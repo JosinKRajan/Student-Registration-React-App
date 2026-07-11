@@ -6,15 +6,23 @@ import './App.css'
 import AddRegister from './components/AddRegister'
 import Search from './components/Search'
 import Delete from '../../studentmanagement-app/src/components/Delete'
+import { BrowserRouter, Route, Routes } from 'react-router'
+import ViewReg from './components/viewReg'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <>
-    <AddRegister/>
-    <Search/>
-    <Delete/> 
+    <> 
+    <BrowserRouter>
+    <Routes>
+      <Route path='/' element={<AddRegister />}/>
+      <Route path='/search' element={<Search />}/>
+      <Route path='/delete' element={<Delete />}/>
+        <Route path='/view' element={<ViewReg/>}/>
+
+    </Routes>
+    </BrowserRouter>
     </>
   )
 }
