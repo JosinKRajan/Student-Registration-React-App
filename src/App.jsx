@@ -5,6 +5,7 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import AddRegister from './components/AddRegister'
 import Search from './components/Search'
+import Delete from '../../studentmanagement-app/src/components/Delete'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -13,6 +14,7 @@ function App() {
     <>
     <AddRegister/>
     <Search/>
+    <Delete/> 
     </>
   )
 }
